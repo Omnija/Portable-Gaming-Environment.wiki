@@ -48,3 +48,33 @@ emulationstation.exe
 You can copy a preset filesystem for your roms provided by the github repo [HERE](https://github.com/Omnija/Portable-Gaming-Environment/archive/master.zip)
 
 merge the `.emulationstation` folder previously created.
+
+### RetroArch
+
+You can either download the stable version from [HERE](http://buildbot.libretro.com/stable/1.3.2/windows/)
+
+For the stable version you can just use the online core updater in retroarch to get your cores.
+
+Or you can download the latest nightly build [**HERE**](http://buildbot.libretro.com/nightly/) be sure to choose **RetroArch_full.7z**
+
+for the nightly build you can either use the online core updater within retroarch or you can download the cores from [**HERE**](http://buildbot.libretro.com/nightly/windows/x86_64/latest/)
+
+Once you have retroarch downloaded you'll create a folder
+
+```
+.emulationstation\systems\retroarch
+``` 
+(Note that the I:\ can be any letter value and it may vary for your setup.)
+
+and extract retroarch into that folder.
+
+If you manually download the cores you'll need to place them here:
+```
+.emulationstation\systems\retroarch\cores
+```
+
+Remember for windows:
+
+x86_64= 64 bit
+
+x86= 32 Bit
