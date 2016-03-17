@@ -30,15 +30,21 @@ When you try to start emulationstation you may have errors saying you are missin
 
 ### Batch Launch Scripts
 
-**Launch Portable (Windowed)**
+**Launch Portable (Windowed).bat**
 ```
 set HOME=%~dp0
 emulationstation.exe --windowed --resolution 1280 720
 ```
 
-**Launch Portable (Fullscreen)**
+**Launch Portable (Fullscreen).bat**
 
 ```
 set HOME=%~dp0
 emulationstation.exe
 ```
+
+### EmulationStation Configs
+
+You can copy a preset filesystem for your roms provided by the github repo [HERE](https://github.com/Omnija/Portable-Gaming-Environment/archive/master.zip)
+
+merge the `.emulationstation` folder previously created.
