@@ -22,6 +22,24 @@
 <td></td>
 </tr>
 <tr>
+<td align="center"><strong>Nintendo DS</strong></td>
+<td align="center">desmume</td>
+<td align="center">nds</td>
+<td>biosnds7.bin, biosnds9.bin, fiirmware.bin</td>
+</tr>
+<tr>
+<td align="center"><strong>Nintendo Gamecube</strong></td>
+<td align="center">dolphin</td>
+<td align="center">gc</td>
+<td></td>
+</tr>
+<tr>
+<td align="center"><strong>Nintendo Wii</strong></td>
+<td align="center">dolphin</td>
+<td align="center">gc</td>
+<td></td>
+</tr>
+<tr>
 <td align="center"><strong>Playstation 1</strong></td>
 <td align="center">epsxe</td>
 <td align="center">psx</td>
