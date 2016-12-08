@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="center"><strong>Nintendo DS</strong></td>
-<td align="center">desmume_libretro-future.dll, desmume_libretro.dll</td>
+<td align="center">desmume_libretro.dll</td>
 <td align="center">nds</td>
 <td></td>
 </tr>
