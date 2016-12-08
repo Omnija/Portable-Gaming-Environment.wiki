@@ -137,7 +137,7 @@
 <td align="center"><strong>Strategy Engine</strong></td>
 <td align="center">stratagus</td>
 <td align="center">ports/stratagus/stargus, ports/stratagus/wargus</td>
-<td>Starcraft, Warcraft</td>
+<td>Starcraft, Warcraft, Wyrmsun</td>
 </tr>
 <tr>
 <td align="center"><strong>Quake 3</strong></td>
