@@ -220,16 +220,28 @@
 <table>
 <thead>
 <tr>
-<td align="center"><strong>Dinothawr</strong></td>
-<td align="center">dinothawr_libretro.dll</td>
-<td align="center">dinothawr</td>
-<td>data</td>
+<th align="center">Console</th>
+<th align="center">Core</th>
+<th align="center">Rom Folder</th>
+<th>Extra</th>
 </tr>
 </thead>
-</table>
+<tbody>
+<tr>
+<td align="center"><strong>Dinothawr</strong></td>
+<td align="center">dinothawr_libretro.dll</td>
+<td align="center">ports</td>
+<td>data</td>
+</tr>
+<tr>
+<td align="center"><strong>Doom</strong></td>
+<td align="center">prboom_libretro.dll</td>
+<td align="center">ports</td>
+<td>wad, iwad</td>
+</tr>
+
 <ul>
 <li>3dengine_libretro.dll</li>
-<li>dinothawr_libretro.dll</li>
 <li>ffmpeg_libretro.dll</li>
 <li>instancingviewer_camera_libretro.dll</li>
 <li>instancingviewer_libretro.dll</li>
@@ -238,7 +250,6 @@
 <li>modelviewer_libretro.dll</li>
 <li>modelviewer_location_libretro.dll</li>
 <li>nxengine_libretro.dll</li>
-<li>prboom_libretro.dll</li>
 <li>scenewalker_libretro.dll</li>
 <li>tyrquake_libretro.dll</li>
 </ul>
