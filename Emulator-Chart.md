@@ -131,7 +131,7 @@
 <td align="center"><strong>Morrowind Engine</strong></td>
 <td align="center">openmw</td>
 <td align="center">ports/morrowind</td>
-<td></td>
+<td>Morrowind</td>
 </tr>
 <tr>
 <td align="center"><strong>Strategy Engine</strong></td>
@@ -143,7 +143,7 @@
 <td align="center"><strong>Quake 3</strong></td>
 <td align="center">ioquake3</td>
 <td align="center">ports/quake3</td>
-<td></td>
+<td>Quake 3</td>
 </tr>
 </table>
 </tbody>
