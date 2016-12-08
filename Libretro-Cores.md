@@ -149,7 +149,7 @@
 <tr>
 <td align="center"><strong>PokeMini</strong></td>
 <td align="center">pokemini_libretro.dll</td>
-<td align="center">pm</td>
+<td align="center">pokemini</td>
 <td>bios.min</td>
 </tr>
 <tr>
@@ -228,6 +228,12 @@
 <td align="center"><strong>Wonderswan</strong></td>
 <td align="center">mednafen_wswan_libretro.dll</td>
 <td align="center">wonderswan</td>
+<td></td>
+</tr>
+<tr>
+<td align="center"><strong>Wonderswan Colour</strong></td>
+<td align="center">mednafen_wswan_libretro.dll</td>
+<td align="center">wonderswancolor</td>
 <td></td>
 </tr>
 <tr>
