@@ -1,4 +1,4 @@
-<p>Emulator Systems</p>
+<p>Console Emulators</p>
 <table>
 <thead>
 <tr>
@@ -10,12 +10,6 @@
 </thead>
 <tbody>
 
-<tr>
-<td align="center"><strong>Adventure Game Studio</strong></td>
-<td align="center">ags</td>
-<td align="center">ags</td>
-<td></td>
-</tr>
 <tr>
 <td align="center"><strong>Apple II</strong></td>
 <td align="center">applewin</td>
@@ -85,6 +79,12 @@
 </thead>
 <tbody>
 
+<tr>
+<td align="center"><strong>Adventure Game Studio</strong></td>
+<td align="center">ags</td>
+<td align="center">ags</td>
+<td></td>
+</tr>
 <tr>
 <td align="center"><strong>Duke Nukem 3D</strong></td>
 <td align="center">eduke32</td>
