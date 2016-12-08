@@ -123,7 +123,7 @@
 <td>MSX.ROM</td>
 </tr>
 <tr>
-<td align="center"><strong>PC</strong></td>
+<td align="center"><strong>PC (Dosbox)</strong></td>
 <td align="center">dosbox_libretro.dll</td>
 <td align="center">pc</td>
 <td></td>
