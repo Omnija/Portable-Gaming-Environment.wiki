@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="center"><strong>Neo Geo</strong></td>
-<td align="center">fb_alpha_libretro.dll</td>
+<td align="center">fb_alpha_libretro.dll, fb_alpha2012_libretro.dll</td>
 <td align="center">fba</td>
 <td>neogeo.zip</td>
 </tr>
@@ -115,6 +115,12 @@
 <td align="center">fceumm_libretro.dll, nestopia_libretro.dll, quicknes_libretro.dll</td>
 <td align="center">nes</td>
 <td></td>
+</tr>
+<tr>
+<td align="center"><strong>MSX</strong></td>
+<td align="center">bluemsx_libretro.dll, fmsx_libretro.dll</td>
+<td align="center">msx</td>
+<td>MSX.ROM</td>
 </tr>
 <tr>
 <td align="center"><strong>PC</strong></td>
