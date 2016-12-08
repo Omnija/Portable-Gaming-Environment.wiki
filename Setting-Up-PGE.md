@@ -1,10 +1,13 @@
+## Portable Gaming Station
+Download, clone or git PGE
+
 ## EmulationStation
 
-First download emulationstation from [**HERE**](http://emulationstation.org/downloads/releases/emulationstation_win32_latest.zip)
+Download emulationstation from [**HERE**](http://emulationstation.org/downloads/releases/emulationstation_win32_latest.zip)
 
 http://emulationstation.org/#download
 
-create a folder called `emulationstation` in your USB drive or external harddrive and extract the zip file into the `emulationstation` folder you just created.
+extract the zip file into the `PGE` folder you just downloaded.
 
 ### Missing DLLs:
 
