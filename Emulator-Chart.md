@@ -66,6 +66,7 @@
 </tbody>
 </table>
 
+<p>Independant System</p>
 <table>
 <thead>
 <tr>
@@ -83,8 +84,10 @@
 <td align="center">ports/eduke32</td>
 <td>duke.rts, duke3d.grp</td>
 </tr>
+</thead>
+<tbody>
 
-<p>Utility Programs</p>
+<p>Utility System</p>
 <table>
 <thead>
 <tr>
