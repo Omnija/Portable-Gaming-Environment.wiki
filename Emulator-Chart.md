@@ -25,7 +25,7 @@
 <td align="center"><strong>Nintendo DS</strong></td>
 <td align="center">desmume</td>
 <td align="center">nds</td>
-<td>biosnds7.bin, biosnds9.bin, fiirmware.bin</td>
+<td>biosnds7.bin, biosnds9.bin, firmware.bin</td>
 </tr>
 <tr>
 <td align="center"><strong>Nintendo Gamecube</strong></td>
