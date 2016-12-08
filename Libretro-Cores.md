@@ -51,20 +51,26 @@
 <td>lynxboot.img</td>
 </tr>
 <tr>
+<td align="center"><strong>Dreamcast</strong></td>
+<td align="center">reicast_libretro.dll</td>
+<td align="center">dreamcast</td>
+<td>dc_boot.bin , flash_boot.bin</td>
+</tr>
+<tr>
 <td align="center"><strong>Gameboy</strong></td>
-<td align="center">mgba,libretro, gambatte_libretro.dll, tgbdual_libretro.dll</td>
+<td align="center">mgba_libretro.dll, gambatte_libretro.dll, tgbdual_libretro.dll</td>
 <td align="center">gb</td>
 <td></td>
 </tr>
 <tr>
 <td align="center"><strong>Gameboy Color</strong></td>
-<td align="center">mgba,libretro, gambatte_libretro.dll, tgbdual_libretro.dll</td>
+<td align="center">mgba_libretro.dll, gambatte_libretro.dll, tgbdual_libretro.dll</td>
 <td align="center">gc</td>
 <td></td>
 </tr>
 <tr>
 <td align="center"><strong>Gameboy Advance</strong></td>
-<td align="center">mgba,libretro, gpsp_libretro, vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll</td>
+<td align="center">mgba_libretro.dll, gpsp_libretro.dll, vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll</td>
 <td align="center">gba</td>
 <td>gba_bios.bin</td>
 </tr>
@@ -76,7 +82,7 @@
 </tr>
 <tr>
 <td align="center"><strong>MAME</strong></td>
-<td align="center">mame_libretro.dll</td>
+<td align="center">mame_libretro.dll, mame2000_libretro.dll, mame2003_libretro.dll, mame2010_libretro.dll, mame2014_libretro.dll,</td>
 <td align="center">mame</td>
 <td></td>
 </tr>
@@ -196,7 +202,7 @@
 </tr>
 <tr>
 <td align="center"><strong>Super Nintendo</strong></td>
-<td align="center">snes9x_libretro.dll, bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x2010_libretro.dll</td>
+<td align="center">snes9x_libretro.dll, bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x2005_libretro.dll, snes9x2010_libretro.dll</td>
 <td align="center">snes</td>
 <td></td>
 </tr>
@@ -270,6 +276,9 @@
 <li>meteor_libretro.dll</li>
 <li>lutro_libretro.dll</li>
 <li>gme_libretro.dll</li>
+<li>ume2014_libretro.dll</li>
+<li>puae_libretro.dll</li>
+<li>puae_libretro.dll</li>
 </ul>
 
 <p>Utility Cores</p>
@@ -281,4 +290,5 @@
 <li>modelviewer_libretro.dll</li>
 <li>modelviewer_location_libretro.dll</li>
 <li>scenewalker_libretro.dll</li>
+<li>remotejoy_libretro.dll</li>
 </ul>
