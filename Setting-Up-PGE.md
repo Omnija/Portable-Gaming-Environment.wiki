@@ -4,7 +4,8 @@ Download emulationstation from [**HERE**](http://emulationstation.org/downloads/
 
 http://emulationstation.org/#download
 
-Create a folder called emulationstation extract the zip file into the `emulationstation` folder you just created.
+Create a folder called emulationstation.
+Extract the zip file into the `emulationstation` folder you just created.
 
 ### Missing DLLs:
 
