@@ -216,14 +216,16 @@
 </table>
 
 <p>Other Misc. Cores</p>
-<table
+
+<table>
+<thead>
 <tr>
 <td align="center"><strong>Dinothawr</strong></td>
 <td align="center">dinothawr_libretro.dll</td>
 <td align="center">dinothawr</td>
 <td>data</td>
-<td></td>
 </tr>
+</thead>
 </table>
 <ul>
 <li>3dengine_libretro.dll</li>
