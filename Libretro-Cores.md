@@ -52,19 +52,19 @@
 </tr>
 <tr>
 <td align="center"><strong>Gameboy</strong></td>
-<td align="center">gambatte_libretro.dll, tgbdual_libretro.dll</td>
+<td align="center">mgba,libretro, gambatte_libretro.dll, tgbdual_libretro.dll</td>
 <td align="center">gb</td>
 <td></td>
 </tr>
 <tr>
 <td align="center"><strong>Gameboy Color</strong></td>
-<td align="center">gambatte_libretro.dll, tgbdual_libretro.dll</td>
+<td align="center">mgba,libretro, gambatte_libretro.dll, tgbdual_libretro.dll</td>
 <td align="center">gc</td>
 <td></td>
 </tr>
 <tr>
 <td align="center"><strong>Gameboy Advance</strong></td>
-<td align="center">vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll</td>
+<td align="center">mgba,libretro, gpsp_libretro, vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll</td>
 <td align="center">gba</td>
 <td>gba_bios.bin</td>
 </tr>
@@ -94,7 +94,7 @@
 </tr>
 <tr>
 <td align="center"><strong>Nintendo 64</strong></td>
-<td align="center">mupen64plus_libretro.dll</td>
+<td align="center">mupen64plus_libretro.dll, glupen64_libretro.dll</td>
 <td align="center">n64</td>
 <td></td>
 </tr>
@@ -268,6 +268,8 @@
 <ul>
 <li>mess_libretro.dll</li>
 <li>meteor_libretro.dll</li>
+<li>lutro_libretro.dll</li>
+<li>gme_libretro.dll</li>
 </ul>
 
 <p>Utility Cores</p>
