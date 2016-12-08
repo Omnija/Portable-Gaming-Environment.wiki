@@ -31,21 +31,6 @@ When you try to start emulationstation you may have errors saying you are missin
 
 64 Bit: [Download](http://download.dll-files.com/7160fc226391c0b50c85571fa1a546e5/d3dx9_43.zip?0XGeSAYEeQ)
 
-### Batch Launch Scripts
-
-**Launch Portable (Windowed).bat**
-```
-set HOME=%~dp0
-emulationstation.exe --windowed --resolution 1280 720
-```
-
-**Launch Portable (Fullscreen).bat**
-
-```
-set HOME=%~dp0
-emulationstation.exe
-```
-
 ### EmulationStation Configs
 
 You can copy a preset filesystem for your roms provided by the github repo [HERE](https://github.com/Omnija/Portable-Gaming-Environment/archive/master.zip)
