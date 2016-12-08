@@ -218,9 +218,10 @@
 <p>Other Misc. Cores</p>
 <table
 <tr>
-<td align="center"><strong>ZXspectrum</strong></td>
-<td align="center">fuse_libretro.dll</td>
-<td align="center">zxspectrum</td>
+<td align="center"><strong>Dinothawr</strong></td>
+<td align="center">dinothawr_libretro.dll</td>
+<td align="center">dinothawr</td>
+<td>data</td>
 <td></td>
 </tr>
 </table>
