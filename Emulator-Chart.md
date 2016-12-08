@@ -64,6 +64,27 @@
 <td>scph-xxxxx.bin</td>
 </tr>
 
+<p>Independant Emulator</p>
+
+<table>
+<thead>
+<tr>
+<th align="center">Console</th>
+<th align="center">Core</th>
+<th align="center">Rom Folder</th>
+<th>Requirements</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td align="center"><strong>Duke Nukem 3D</strong></td>
+<td align="center">eduke32</td>
+<td align="center">ports/eduke32</td>
+<td>duke.rts, duke3d.grp</td>
+</tr>
+
+<p>Utility Programs</p>
 <table>
 <thead>
 <tr>
