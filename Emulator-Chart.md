@@ -63,8 +63,8 @@
 <td align="center">ps2</td>
 <td>scph-xxxxx.bin</td>
 </tr>
-
-<p>Independant Emulator</p>
+</tbody>
+</table>
 
 <table>
 <thead>
