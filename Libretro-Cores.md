@@ -284,7 +284,7 @@
 <li>gme_libretro.dll</li>
 <li>ume2014_libretro.dll</li>
 <li>puae_libretro.dll</li>
-<li>puae_libretro.dll</li>
+<li>02em_libretro.dll</li>
 </ul>
 
 <p>Utility Cores</p>
