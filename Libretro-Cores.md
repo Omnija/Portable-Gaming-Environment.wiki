@@ -242,25 +242,25 @@
 <tr>
 <td align="center"><strong>Cavestory</strong></td>
 <td align="center">nxengine_libretro.dll</td>
-<td align="center">ports</td>
+<td align="center">ports/cavestory</td>
 <td>cavestory</td>
 </tr>
 <tr>
 <td align="center"><strong>Dinothawr</strong></td>
 <td align="center">dinothawr_libretro.dll</td>
-<td align="center">ports</td>
+<td align="center">ports/dinothawr</td>
 <td>data</td>
 </tr>
 <tr>
 <td align="center"><strong>Doom</strong></td>
 <td align="center">prboom_libretro.dll</td>
-<td align="center">ports</td>
+<td align="center">ports/doom</td>
 <td>wad, iwad</td>
 </tr>
 <tr>
 <td align="center"><strong>Quake</strong></td>
 <td align="center">tyrquake_libretro.dll</td>
-<td align="center">ports</td>
+<td align="center">ports/quake/id1</td>
 <td>pak</td>
 </tr>
 </tbody>
