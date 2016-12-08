@@ -69,6 +69,12 @@
 <td>gba_bios.bin</td>
 </tr>
 <tr>
+<td align="center"><strong>Game & Watch</strong></td>
+<td align="center">gw_libretro.dll</td>
+<td align="center">gw</td>
+<td></td>
+</tr>
+<tr>
 <td align="center"><strong>MAME</strong></td>
 <td align="center">mame_libretro.dll</td>
 <td align="center">mame</td>
@@ -127,6 +133,12 @@
 <td align="center">mednafen_psx_libretro.dll</td>
 <td align="center">psx</td>
 <td>scph5500.bin, scph5501.bin, scph5502.bin</td>
+</tr>
+<tr>
+<td align="center"><strong>PokeMini</strong></td>
+<td align="center">pokemini_libretro.dll</td>
+<td align="center">pm</td>
+<td>bios.min</td>
 </tr>
 <tr>
 <td align="center"><strong>PSP</strong></td>
