@@ -18,5 +18,5 @@
 <td align="center"><strong>Playstation 2</strong></td>
 <td align="center">pcsx2</td>
 <td align="center">ps2</td>
-<td>scph-xxxx.bin</td>
+<td>scph-xxxxx.bin</td>
 </tr>
