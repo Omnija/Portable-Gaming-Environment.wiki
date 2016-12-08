@@ -216,7 +216,7 @@
 </table>
 
 <p>Other Misc. Cores</p>
-</table
+<table
 <tr>
 <td align="center"><strong>ZXspectrum</strong></td>
 <td align="center">fuse_libretro.dll</td>
