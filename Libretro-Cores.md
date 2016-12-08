@@ -224,7 +224,7 @@
 <th align="center">Rom Folder</th>
 <th>Requirements</th>
 </tr>
-<tbody>
+
 <tr>
 <td align="center"><strong>Cavestory</strong></td>
 <td align="center">nxengine_libretro.dll</td>
