@@ -281,10 +281,8 @@
 <li>mess_libretro.dll</li>
 <li>meteor_libretro.dll</li>
 <li>lutro_libretro.dll</li>
-<li>gme_libretro.dll</li>
 <li>ume2014_libretro.dll</li>
 <li>puae_libretro.dll</li>
-<li>02em_libretro.dll</li>
 </ul>
 
 <p>Utility Cores</p>
@@ -293,6 +291,7 @@
 <li>ffmpeg_libretro.dll</li>
 <li>instancingviewer_camera_libretro.dll</li>
 <li>instancingviewer_libretro.dll</li>
+<li>gme_libretro.dll</li>
 <li>modelviewer_libretro.dll</li>
 <li>modelviewer_location_libretro.dll</li>
 <li>scenewalker_libretro.dll</li>
