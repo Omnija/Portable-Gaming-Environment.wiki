@@ -215,7 +215,7 @@
 </tbody>
 </table>
 
-<p>Other Misc. Cores</p>
+<p>Independant Cores</p>
 
 <table>
 <thead>
@@ -223,7 +223,7 @@
 <th align="center">Console</th>
 <th align="center">Core</th>
 <th align="center">Rom Folder</th>
-<th>Extra</th>
+<th>Requirements</th>
 </tr>
 </thead>
 <tbody>
@@ -239,7 +239,24 @@
 <td align="center">ports</td>
 <td>wad, iwad</td>
 </tr>
-
+<tr>
+<td align="center"><strong>Quake</strong></td>
+<td align="center">tyrquake_libretro.dll</td>
+<td align="center">ports</td>
+<td>pak</td>
+</tr>
+<tr>
+<td align="center"><strong>Cavestory</strong></td>
+<td align="center">nxengine_libretro.dll</td>
+<td align="center">ports</td>
+<td>cavestory</td>
+</tr>
+<tr>
+<td align="center"><strong>Cavestory</strong></td>
+<td align="center">nxengine_libretro.dll</td>
+<td align="center">ports</td>
+<td>cavestory</td>
+</tr>
 <ul>
 <li>3dengine_libretro.dll</li>
 <li>ffmpeg_libretro.dll</li>
@@ -249,7 +266,5 @@
 <li>meteor_libretro.dll</li>
 <li>modelviewer_libretro.dll</li>
 <li>modelviewer_location_libretro.dll</li>
-<li>nxengine_libretro.dll</li>
 <li>scenewalker_libretro.dll</li>
-<li>tyrquake_libretro.dll</li>
 </ul>
