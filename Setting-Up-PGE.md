@@ -1,13 +1,10 @@
-## Portable Gaming Station
-Download, clone or git PGE
-
 ## EmulationStation
 
 Download emulationstation from [**HERE**](http://emulationstation.org/downloads/releases/emulationstation_win32_latest.zip)
 
 http://emulationstation.org/#download
 
-extract the zip file into the `PGE` folder you just downloaded.
+Create a folder called emulationstation extract the zip file into the `emulationstation` folder you just created.
 
 ### Missing DLLs:
 
@@ -31,7 +28,7 @@ When you try to start emulationstation you may have errors saying you are missin
 
 64 Bit: [Download](http://download.dll-files.com/7160fc226391c0b50c85571fa1a546e5/d3dx9_43.zip?0XGeSAYEeQ)
 
-### EmulationStation Configs
+### PGE Configs
 
 You can copy a preset filesystem for your roms provided by the github repo [HERE](https://github.com/Omnija/Portable-Gaming-Environment/archive/master.zip)
 
