@@ -8,6 +8,19 @@
 </tr>
 </thead>
 <tbody>
+
+<tr>
+<td align="center"><strong>Adventure Game Studio</strong></td>
+<td align="center">ags</td>
+<td align="center">ags</td>
+<td></td>
+</tr>
+<tr>
+<td align="center"><strong>Apple II</strong></td>
+<td align="center">applewin</td>
+<td align="center">apple2</td>
+<td></td>
+</tr>
 <tr>
 <td align="center"><strong>Playstation 1</strong></td>
 <td align="center">epsxe</td>
@@ -19,4 +32,22 @@
 <td align="center">pcsx2</td>
 <td align="center">ps2</td>
 <td>scph-xxxxx.bin</td>
+</tr>
+
+<table>
+<thead>
+<tr>
+<th align="center">Program</th>
+<th align="center">Utility</th>
+<th align="center">Rom Folder</th>
+<th>File Type</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td align="center"><strong>CDisplayEX</strong></td>
+<td align="center">Comic Book Reader</td>
+<td align="center">bookreader</td>
+<td></td>
 </tr>
