@@ -84,7 +84,7 @@
 <td align="center">ports/eduke32</td>
 <td>duke.rts, duke3d.grp</td>
 </tr>
-</thead>
+</table>
 </tbody>
 
 <p>Utility System</p>
@@ -105,4 +105,5 @@
 <td align="center">bookreader</td>
 <td></td>
 </tr>
+</table>
 </tbody>
