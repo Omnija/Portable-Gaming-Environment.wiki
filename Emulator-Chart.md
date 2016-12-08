@@ -35,6 +35,12 @@
 <td>biosnds7.bin, biosnds9.bin, firmware.bin</td>
 </tr>
 <tr>
+<td align="center"><strong>Nintendo 3DS</strong></td>
+<td align="center">citra</td>
+<td align="center">3ds</td>
+<td></td>
+</tr>
+<tr>
 <td align="center"><strong>Nintendo Gamecube</strong></td>
 <td align="center">dolphin</td>
 <td align="center">gc</td>
