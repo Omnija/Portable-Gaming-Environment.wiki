@@ -228,6 +228,12 @@
 </thead>
 <tbody>
 <tr>
+<td align="center"><strong>Cavestory</strong></td>
+<td align="center">nxengine_libretro.dll</td>
+<td align="center">ports</td>
+<td>cavestory</td>
+</tr>
+<tr>
 <td align="center"><strong>Dinothawr</strong></td>
 <td align="center">dinothawr_libretro.dll</td>
 <td align="center">ports</td>
@@ -251,19 +257,15 @@
 <td align="center">ports</td>
 <td>cavestory</td>
 </tr>
-<tr>
-<td align="center"><strong>Cavestory</strong></td>
-<td align="center">nxengine_libretro.dll</td>
-<td align="center">ports</td>
-<td>cavestory</td>
-</tr>
+<li>mess_libretro.dll</li>
+<li>meteor_libretro.dll</li>
+
+<p>Utility Cores</p>
 <ul>
 <li>3dengine_libretro.dll</li>
 <li>ffmpeg_libretro.dll</li>
 <li>instancingviewer_camera_libretro.dll</li>
 <li>instancingviewer_libretro.dll</li>
-<li>mess_libretro.dll</li>
-<li>meteor_libretro.dll</li>
 <li>modelviewer_libretro.dll</li>
 <li>modelviewer_location_libretro.dll</li>
 <li>scenewalker_libretro.dll</li>
