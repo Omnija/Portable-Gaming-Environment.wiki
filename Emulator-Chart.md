@@ -67,7 +67,7 @@
 </tbody>
 </table>
 
-<p>Independant System</p>
+<p>Independant Systems</p>
 <table>
 <thead>
 <tr>
@@ -88,7 +88,7 @@
 </table>
 </tbody>
 
-<p>Utility System</p>
+<p>Utility Systems</p>
 <table>
 <thead>
 <tr>
