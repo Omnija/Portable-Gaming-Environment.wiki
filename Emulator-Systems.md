@@ -14,3 +14,9 @@
 <td align="center">psx</td>
 <td>scph1001.bin</td>
 </tr>
+<tr>
+<td align="center"><strong>Playstation 2</strong></td>
+<td align="center">pcsx2</td>
+<td align="center">ps2</td>
+<td>SCPH-XXXXX.bin</td>
+</tr>
