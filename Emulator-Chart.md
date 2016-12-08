@@ -85,7 +85,7 @@
 <td>duke.rts, duke3d.grp</td>
 </tr>
 </thead>
-<tbody>
+</tbody>
 
 <p>Utility System</p>
 <table>
