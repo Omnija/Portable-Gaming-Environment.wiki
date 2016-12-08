@@ -22,6 +22,12 @@
 <td></td>
 </tr>
 <tr>
+<td align="center"><strong>Duke Nukem 3d</strong></td>
+<td align="center">eduke32</td>
+<td align="center">ports/eduke32</td>
+<td></td>
+</tr>
+<tr>
 <td align="center"><strong>Nintendo DS</strong></td>
 <td align="center">desmume</td>
 <td align="center">nds</td>
@@ -36,7 +42,13 @@
 <tr>
 <td align="center"><strong>Nintendo Wii</strong></td>
 <td align="center">dolphin</td>
-<td align="center">gc</td>
+<td align="center">wii</td>
+<td></td>
+</tr>
+<tr>
+<td align="center"><strong>PC (dosbox)</strong></td>
+<td align="center">dosbox</td>
+<td align="center">pc</td>
 <td></td>
 </tr>
 <tr>
