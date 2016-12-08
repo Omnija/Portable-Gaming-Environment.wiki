@@ -52,13 +52,13 @@
 </tr>
 <tr>
 <td align="center"><strong>Gameboy</strong></td>
-<td align="center">gambatte_libretro.dll</td>
+<td align="center">gambatte_libretro.dll, tgbdual_libretro.dll</td>
 <td align="center">gb</td>
 <td></td>
 </tr>
 <tr>
 <td align="center"><strong>Gameboy Color</strong></td>
-<td align="center">gambatte_libretro.dll</td>
+<td align="center">gambatte_libretro.dll, tgbdual_libretro.dll</td>
 <td align="center">gc</td>
 <td></td>
 </tr>
@@ -230,6 +230,5 @@
 <li>nxengine_libretro.dll</li>
 <li>prboom_libretro.dll</li>
 <li>scenewalker_libretro.dll</li>
-<li>tgbdual_libretro.dll</li>
 <li>tyrquake_libretro.dll</li>
 </ul>
