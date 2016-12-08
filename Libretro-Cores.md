@@ -184,7 +184,7 @@
 </tr>
 <tr>
 <td align="center"><strong>Super Nintendo</strong></td>
-<td align="center">snes9x_libretro.dll, bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x_next_libretro.dll</td>
+<td align="center">snes9x_libretro.dll, bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x2010_libretro.dll</td>
 <td align="center">snes</td>
 <td></td>
 </tr>
