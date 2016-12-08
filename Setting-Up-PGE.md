@@ -32,7 +32,7 @@ When you try to start emulationstation you may have errors saying you are missin
 
 You can copy a preset filesystem for your roms provided by the github repo [HERE](https://github.com/Omnija/Portable-Gaming-Environment/archive/master.zip)
 
-merge the `.emulationstation` folder previously created.
+merge the `Portable-Gaming-Environment` into `emulationstation` folder previously created. This is best to recieve any system configs or .bat files we have `added`/`updated` or `included`.
 
 ### RetroArch
 
