@@ -4,7 +4,7 @@ Download emulationstation from [**HERE**](http://emulationstation.org/downloads/
 
 http://emulationstation.org/#download
 
-create a folder called <code>emulationstation</code> on your `USB Drive/External Harddrive or Desktop` and extract the zip file into the <code>emulationstation</code> folder you just created.
+create a folder called <code>emulationstation</code> on your `USB Drive` / `External Harddrive` or `Desktop` and extract the zip file into the <code>emulationstation</code> folder you just created.
 
 ### Missing DLLs:
 
