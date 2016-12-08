@@ -218,14 +218,12 @@
 <p>Independant Cores</p>
 
 <table>
-<thead>
 <tr>
 <th align="center">Console</th>
 <th align="center">Core</th>
 <th align="center">Rom Folder</th>
 <th>Requirements</th>
 </tr>
-</thead>
 <tbody>
 <tr>
 <td align="center"><strong>Cavestory</strong></td>
@@ -251,14 +249,10 @@
 <td align="center">ports</td>
 <td>pak</td>
 </tr>
-<tr>
-<td align="center"><strong>Cavestory</strong></td>
-<td align="center">nxengine_libretro.dll</td>
-<td align="center">ports</td>
-<td>cavestory</td>
-</tr>
+<ul>
 <li>mess_libretro.dll</li>
 <li>meteor_libretro.dll</li>
+</ul>
 
 <p>Utility Cores</p>
 <ul>
